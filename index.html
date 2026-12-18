@@ -4,101 +4,343 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Archivio 137 | Independent Scientific Archive</title>
-<meta name="description" content="Archivio indipendente di documentazione scientifica.">
+
+<title>Mi vergogno di quello che ho fatto. Il mondo deve sapere. Sei la mia ultima speranza. | De Luca J. et al. (2026)</title>
+
+<meta name="description" content="De Luca J. et al. (2026). Mi vergogno di quello che ho fatto. Il mondo deve sapere. Sei la mia ultima speranza. Archivio 137, manoscritto 1931-137.">
+
+<meta name="author" content="Jacopo De Luca et al.">
 <meta name="robots" content="noindex">
+<link rel="canonical" href="https://archivio137.github.io/">
+
 <style>
+:root {
+    --red: #762323;
+    --ink: #252525;
+    --muted: #747474;
+    --paper: #ffffff;
+    --background: #f5f5f3;
+    --border: #dedede;
+}
+
 * {
     box-sizing: border-box;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
-    background: #f5f5f3;
-    color: #252525;
+    background: var(--background);
+    color: var(--ink);
     font-family: Georgia, "Times New Roman", serif;
-    line-height: 1.7;
+    font-size: 17px;
+    line-height: 1.75;
 }
+
 header {
-    background: #762323;
+    background: var(--red);
     color: white;
     padding: 28px 6%;
     display: flex;
     align-items: center;
     gap: 25px;
 }
+
 .logo {
     font-size: 46px;
     border-right: 1px solid #ffffff66;
     padding-right: 25px;
 }
+
 .brand {
     font-family: Arial, sans-serif;
     font-size: 25px;
     letter-spacing: 3px;
 }
+
 .subtitle {
-    font-size: 12px;
-    letter-spacing: 1px;
+    font: 11px Arial, sans-serif;
+    letter-spacing: 1.5px;
     color: #e4cccc;
+    margin-top: 6px;
 }
+
 nav {
     background: #292929;
-    color: #eeeeee;
-    padding: 12px 6%;
-    font: 13px Arial, sans-serif;
+    color: white;
+    padding: 13px 6%;
+    font: 12px Arial, sans-serif;
+    letter-spacing: 1px;
 }
+
 main {
     max-width: 1000px;
     margin: 35px auto;
-    padding: 45px;
-    background: white;
-    border: 1px solid #dddddd;
+    padding: 48px;
+    background: var(--paper);
+    border: 1px solid var(--border);
 }
+
 .metadata {
     font: 12px Arial, sans-serif;
-    color: #777777;
+    color: var(--muted);
     letter-spacing: 1px;
 }
+
 h1 {
-    font-size: 34px;
-    line-height: 1.25;
+    font-size: 36px;
     font-weight: normal;
+    line-height: 1.25;
+    margin: 22px 0;
 }
+
 h2 {
-    font-size: 22px;
-    border-bottom: 1px solid #dddddd;
+    font-size: 23px;
+    font-weight: normal;
+    margin-top: 38px;
+    border-bottom: 1px solid var(--border);
     padding-bottom: 8px;
 }
+
 .authors {
-    color: #762323;
-    font-size: 18px;
+    font-size: 19px;
+    color: var(--red);
+    margin-bottom: 5px;
 }
-.status {
-    background: #f5f5f5;
-    border-left: 3px solid #762323;
-    padding: 16px;
+
+.affiliations {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 0;
+}
+
+p {
+    margin: 14px 0;
+}
+
+a {
+    color: var(--red);
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 24px 0;
+    padding: 18px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+button, .tool-link {
+    display: inline-block;
+    font: 13px Arial, sans-serif;
+    padding: 11px 15px;
+    background: white;
+    color: var(--red);
+    border: 1px solid var(--red);
+    border-radius: 2px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, .tool-link:hover {
+    background: var(--red);
+    color: white;
+}
+
+.warning {
+    border-left: 3px solid var(--red);
+    background: #f7f3f1;
+    padding: 13px 18px;
     font-size: 14px;
 }
-footer {
-    text-align: center;
-    font: 12px Arial, sans-serif;
-    color: #777777;
-    padding: 30px;
+
+.contents {
+    background: #f7f7f5;
+    padding: 18px 24px;
+    margin: 28px 0;
+    border: 1px solid var(--border);
 }
-@media (max-width: 600px) {
+
+.contents strong {
+    font: bold 13px Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+.contents ol {
+    margin-bottom: 0;
+    padding-left: 22px;
+}
+
+.contents a {
+    text-decoration: none;
+}
+
+.contents a:hover {
+    text-decoration: underline;
+}
+
+.keywords {
+    font-size: 14px;
+    color: #666;
+}
+
+.personal {
+    margin: 30px 0;
+    padding: 24px 28px;
+    border-left: 2px solid var(--red);
+    background: #faf8f6;
+}
+
+.personal p {
+    margin: 12px 0;
+}
+
+.redacted {
+    background: #252525;
+    color: #252525;
+    padding: 0 7px;
+    user-select: none;
+}
+
+.reference {
+    font-size: 15px;
+    padding-left: 26px;
+    text-indent: -26px;
+}
+
+.history-entry {
+    border-left: 2px solid var(--border);
+    padding: 8px 18px 20px;
+    margin-left: 4px;
+}
+
+.version {
+    font: bold 12px Arial, sans-serif;
+    color: var(--red);
+    letter-spacing: 1px;
+}
+
+.history-entry p {
+    margin: 5px 0;
+}
+
+.end-note {
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+    border-top: 1px solid var(--border);
+    padding-top: 25px;
+    margin-top: 45px;
+}
+
+footer {
+    color: var(--muted);
+    text-align: center;
+    font: 11px Arial, sans-serif;
+    padding: 20px 20px 35px;
+    line-height: 1.8;
+}
+
+#copy-status {
+    font: 13px Arial, sans-serif;
+    color: var(--red);
+    align-self: center;
+}
+
+@media (max-width: 650px) {
     main {
-        margin: 15px;
-        padding: 22px;
+        margin: 14px;
+        padding: 23px;
     }
+
     h1 {
         font-size: 27px;
     }
+
+    body {
+        font-size: 16px;
+    }
+
     .brand {
         font-size: 19px;
+    }
+
+    .logo {
+        font-size: 36px;
+        padding-right: 16px;
+    }
+
+    header {
+        gap: 16px;
+    }
+
+    .personal {
+        padding: 15px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        font-size: 11pt;
+    }
+
+    header {
+        color: black;
+        background: white;
+        padding: 10px 0;
+        border-bottom: 1px solid black;
+    }
+
+    .subtitle {
+        color: #555;
+    }
+
+    nav, .toolbar, .contents, #revisioni {
+        display: none;
+    }
+
+    main {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border: none;
+    }
+
+    h1 {
+        font-size: 23pt;
+    }
+
+    h2 {
+        font-size: 15pt;
+        break-after: avoid;
+    }
+
+    a {
+        color: black;
+    }
+
+    footer {
+        font-size: 9pt;
+    }
+
+    @page {
+        size: A4;
+        margin: 20mm;
     }
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -117,50 +359,457 @@ footer {
 </nav>
 
 <main>
-    <div class="metadata">
-        THEORETICAL PHYSICS · MANUSCRIPT 1931-137
-    </div>
 
-    <h1>Archivio in fase di allestimento</h1>
+<div class="metadata">
+    THEORETICAL PHYSICS · MANUSCRIPT 1931-137
+</div>
 
-    <p class="authors">
-        Scientific Documentation Division
-    </p>
+<h1>Mi vergogno di quello che ho fatto. Il mondo deve sapere. Sei la mia ultima speranza.</h1>
 
-    <div class="metadata">
-        2026 · VERSION 1.0
-    </div>
+<p class="authors">Jacopo De Luca et al.</p>
 
-    <hr>
+<p class="affiliations">
+    Affiliazioni degli autori rimosse su richiesta
+    degli interessati.
+</p>
 
-    <h2>Abstract</h2>
+<div class="metadata">
+    2026 · VERSION 3.0 · FINAL REVISION
+</div>
 
+<div class="toolbar">
+
+    <button onclick="window.print()">
+        Salva manoscritto in PDF
+    </button>
+
+    <button onclick="copyCitation()">
+        Copia citazione
+    </button>
+
+    <a class="tool-link" href="#revisioni">
+        Submission history
+    </a>
+
+    <span id="copy-status" role="status"></span>
+
+</div>
+
+<div class="warning">
+    Manoscritto non sottoposto a revisione paritaria.
+    La documentazione originale non è più accessibile
+    agli autori.
+</div>
+
+<h2 id="abstract">Abstract</h2>
+
+<p>
+Il presente lavoro intende documentare le circostanze
+scientifiche e politiche che hanno preceduto gli eventi
+comunemente noti come il Macello. In particolare,
+vengono esaminate le conseguenze della prima produzione
+sperimentale di un monopolo magnetico e la successiva
+variazione della costante di struttura fine.
+La pubblicazione si rende necessaria a seguito della
+soppressione della documentazione originale e
+dell'impossibilità di proseguire le attività di ricerca
+attraverso i canali istituzionali.
+</p>
+
+<p>
+Gli autori ritengono che la conservazione di queste
+informazioni costituisca, allo stato attuale, una delle
+poche possibilità di intervento ancora disponibili.
+</p>
+
+<p class="keywords">
+<strong>Parole chiave:</strong> monopolo magnetico,
+Paul Dirac, costante di struttura fine, censura
+scientifica, interpretazione a molti mondi.
+</p>
+
+<div class="contents">
+<strong>CONTENUTI</strong>
+<ol>
+    <li><a href="#introduzione">Introduzione</a></li>
+    <li><a href="#metodi">Materiali e metodi</a></li>
+    <li><a href="#risultati">Risultati</a></li>
+    <li><a href="#discussioni">Discussioni</a></li>
+    <li><a href="#contributi">Contributi degli autori</a></li>
+    <li><a href="#conflitti">Conflitti di interesse</a></li>
+    <li><a href="#dati">Disponibilità dei dati</a></li>
+    <li><a href="#finanziamenti">Finanziamenti</a></li>
+    <li><a href="#ringraziamenti">Ringraziamenti</a></li>
+    <li><a href="#bibliografia">Riferimenti bibliografici</a></li>
+</ol>
+</div>
+
+<h2 id="introduzione">1. Introduzione</h2>
+
+<p>
+La crisi politica degli ultimi anni ha progressivamente
+compromesso l'indipendenza della ricerca scientifica.
+Le iniziali restrizioni alla divulgazione sono state
+seguite dalla sospensione di numerosi programmi
+universitari e, infine, dalla messa al bando di gran
+parte della letteratura riguardante la fisica moderna.
+</p>
+
+<p>
+Il provvedimento, ufficialmente giustificato dalla
+necessità di tutelare la sicurezza nazionale, ha
+interessato anche testi di carattere puramente
+divulgativo.
+</p>
+
+<p>
+Tra i pochi documenti sopravvissuti figura un capitolo
+di un volume del Satiro Scientifico dedicato alla vita
+e alle scoperte di Paul Adrien Maurice Dirac, redatto
+dall'autore principale del presente manoscritto.
+</p>
+
+<p>
+Una copia del capitolo è stata rinvenuta presso la
+Biblioteca Angelica di Roma. Il documento, sebbene
+privo di particolare valore accademico, contiene
+informazioni utili alla comprensione degli eventi
+qui descritti.
+</p>
+
+<p>Si è pertanto ritenuto opportuno preservarlo.</p>
+
+<h2 id="metodi">2. Materiali e metodi</h2>
+
+<p>
+L'autore principale ha partecipato, in qualità di
+giovane ricercatore, al programma sperimentale diretto
+dal professor Hansen, finalizzato alla produzione
+di un monopolo magnetico.
+</p>
+
+<p>
+L'obiettivo iniziale del progetto consisteva nella
+verifica sperimentale delle ipotesi formulate da
+Dirac nel 1931. I risultati preliminari suggerivano
+tuttavia la possibilità di un'interazione imprevista
+tra il monopolo e le proprietà del vuoto quantistico.
+</p>
+
+<p>
+Nonostante le anomalie riscontrate, la sperimentazione
+è proseguita.
+</p>
+
+<p>
+Le richieste di sospensione avanzate da alcuni membri
+del gruppo sono state respinte. L'autore principale
+non figurava tra coloro che avevano richiesto la
+sospensione.
+</p>
+
+<p>Si ritiene importante precisarlo.</p>
+
+<h2 id="risultati">3. Risultati</h2>
+
+<p>
+La produzione del monopolo magnetico è stata seguita
+da una variazione, inizialmente trascurabile, del
+valore della costante di struttura fine.
+</p>
+
+<p>
+Le prime anomalie hanno interessato gli strumenti
+di misurazione più sensibili: orologi atomici,
+dispositivi laser e sistemi di navigazione satellitare.
+In un secondo momento sono state osservate alterazioni
+degli spettri atomici e delle proprietà chimiche
+di numerosi materiali.
+</p>
+
+<p>
+L'ipotesi iniziale, secondo cui tali fenomeni fossero
+circoscritti all'ambiente sperimentale, è stata
+definitivamente abbandonata.
+</p>
+
+<p>
+La variazione non riguardava gli strumenti con cui
+misuravamo la natura.
+</p>
+
+<p>Riguardava la natura stessa.</p>
+
+<p>
+Le autorità sono state informate. I risultati non
+sono stati resi pubblici e la documentazione
+sperimentale è stata sequestrata.
+</p>
+
+<p>
+Le attività del professor Hansen, per quanto risulta
+agli autori, non sono state interrotte.
+</p>
+
+<h2 id="discussioni">4. Discussioni</h2>
+
+<p>
+A seguito dell'impossibilità di intervenire attraverso
+i canali istituzionali, alcuni dottorandi e ricercatori
+hanno costituito un'associazione indipendente con
+l'obiettivo di ostacolare la prosecuzione degli
+esperimenti e individuare una possibile soluzione.
+</p>
+
+<p>
+I nominativi dei partecipanti sono stati omessi
+per ragioni di sicurezza.
+</p>
+
+<p>
+Le risorse a nostra disposizione sono limitate.
+Il tempo ancora di più.
+</p>
+
+<p>
+Negli ultimi mesi abbiamo preso in considerazione
+diverse ipotesi, alcune delle quali, in circostanze
+ordinarie, avrebbero suscitato ilarità nella comunità
+scientifica. Una di queste riguarda l'interpretazione
+a molti mondi della meccanica quantistica e la
+possibilità, puramente speculativa, di trasferire
+informazioni tra universi differenti.
+</p>
+
+<p>
+Non disponiamo di evidenze sufficienti per stabilire
+se tale operazione sia effettivamente realizzabile.
+Ma non disponiamo neppure di alternative.
+</p>
+
+<p>
+Abbiamo inoltre individuato una persona estranea
+all'ambiente accademico che potrebbe aiutarci.
+Si tratta di Michela Satiro, giornalista e scrittrice,
+con la quale l'autore principale ha intrattenuto uno
+scambio di corrispondenza attraverso le annotazioni
+al margine del capitolo precedentemente menzionato.
+</p>
+
+<p>
+A lei è affidata l'ultima parte di questo lavoro.
+</p>
+
+<div class="personal">
+
+<p>Michela.</p>
+
+<p>
+Se stai leggendo questo paper vuol dire che è
+arrivato il momento. Spero tu possa scusare la
+mia diffidenza. Non volevo farti seguire, dovevo
+assicurarmi che non stessi col governo.
+</p>
+
+<p>Ora tocca a te.</p>
+
+<p>
+Dall'altra parte della città c'è un mio caro amico,
+Riccardo C., ricercatore in fisica quantistica.
+Non so se sei familiare con la teoria dei molti
+universi, ma non importa, lascia fare a lui.
+</p>
+
+<p>
+Cerca qualcuno a cui far recapitare il manoscritto.
+</p>
+
+<p>Grazie di tutto.</p>
+
+<p style="text-align:right;font-style:italic">
+    J.
+</p>
+
+</div>
+
+<h2 id="contributi">5. Contributi degli autori</h2>
+
+<p>
+J.D.L.: progettazione sperimentale, acquisizione
+e interpretazione dei dati, redazione del manoscritto.
+</p>
+
+<p>R.C.: elaborazione teorica.</p>
+
+<p>
+<span class="redacted" aria-label="Identità oscurata">
+    AUTORE 03
+</span>: contributo rimosso.
+</p>
+
+<p>
+<span class="redacted" aria-label="Identità oscurata">
+    AUTORE 04
+</span>: contributo rimosso.
+</p>
+
+<p>I contributi dei restanti autori sono stati oscurati.</p>
+
+<h2 id="conflitti">6. Conflitti di interesse</h2>
+
+<p>
+L'autore principale dichiara di trovarsi in una
+condizione di pieno conflitto di interessi, avendo
+contribuito personalmente alla realizzazione degli
+esperimenti del professor Hansen.
+</p>
+
+<p>
+L'autore riconosce che, in assenza del proprio
+contributo, gli eventi descritti nel presente
+lavoro avrebbero potuto non verificarsi.
+</p>
+
+<h2 id="dati">7. Disponibilità dei dati</h2>
+
+<p>
+I dati originali non sono più accessibili agli
+autori. L'unico documento di cui si ritiene ancora
+possibile garantire la conservazione è il manoscritto
+citato nella sezione 1.
+</p>
+
+<h2 id="finanziamenti">8. Finanziamenti</h2>
+
+<p>Nessuno.</p>
+
+<h2 id="ringraziamenti">9. Ringraziamenti</h2>
+
+<p>
+Gli autori ringraziano il personale della Biblioteca
+Angelica e tutti coloro che, nonostante le disposizioni
+vigenti, hanno continuato a custodire libri.
+</p>
+
+<p>
+L'autore principale desidera inoltre ringraziare
+una persona per avergli ricordato che esistono
+problemi di portata gigagalattica che non possono
+essere risolti soltanto pensando.
+</p>
+
+<h2 id="bibliografia">10. Riferimenti bibliografici</h2>
+
+<p class="reference">
+[1] Dirac, P. A. M. (1931).
+Quantised Singularities in the Electromagnetic Field.
+<em>Proceedings of the Royal Society A</em>,
+133, 60–72.
+<a href="https://doi.org/10.1098/rspa.1931.0130"
+target="_blank" rel="noopener noreferrer">DOI</a>
+</p>
+
+<p class="reference">
+[2] Dirac, P. A. M. (1937).
+The Cosmological Constants.
+<em>Nature</em>, 139, 323.
+<a href="https://doi.org/10.1038/139323a0"
+target="_blank" rel="noopener noreferrer">DOI</a>
+</p>
+
+<p class="reference">
+[3] Everett, H. (1957).
+“Relative State” Formulation of Quantum Mechanics.
+<em>Reviews of Modern Physics</em>, 29, 454–462.
+<a href="https://doi.org/10.1103/RevModPhys.29.454"
+target="_blank" rel="noopener noreferrer">DOI</a>
+</p>
+
+<p class="reference">
+[4] Hansen et al. (2026).
+<span class="redacted" aria-label="Titolo oscurato">
+DOCUMENTO CLASSIFICATO
+</span>.
+<em>Documento non più disponibile.</em>
+</p>
+
+<p class="reference">
+[5] De Luca, J.
+<em>Il Satiro Scientifico.</em>
+Capitolo: L'uomo che raddoppiò l'universo.
+Unica copia nota: Biblioteca Angelica, Roma.
+</p>
+
+<section id="revisioni">
+
+<h2>Submission history</h2>
+
+<div class="history-entry">
+    <div class="version">VERSION 1.0</div>
     <p>
-        Archivio indipendente dedicato alla conservazione
-        e alla consultazione della documentazione
-        scientifica.
+        Experimental Evidence of Magnetic Monopoles
+        and Anomalous Electromagnetic Coupling
     </p>
+    <p class="metadata">ORIGINAL SUBMISSION · 2026</p>
+</div>
 
-    <h2>Disponibilità dei manoscritti</h2>
-
-    <div class="status">
-        La documentazione è attualmente in fase
-        di catalogazione.
-    </div>
-
-    <h2>Informazioni sull'archivio</h2>
-
+<div class="history-entry">
+    <div class="version">VERSION 2.0</div>
     <p>
-        La conoscenza appartiene a tutti.
-        La sua conservazione è una responsabilità
-        collettiva.
+        On the Irreversible Consequences of
+        Magnetic Monopole Production
     </p>
+    <p class="metadata">REVISED RESULTS · 2026</p>
+</div>
+
+<div class="history-entry">
+    <div class="version">VERSION 3.0</div>
+    <p>
+        Mi vergogno di quello che ho fatto.
+        Il mondo deve sapere.
+        Sei la mia ultima speranza.
+    </p>
+    <p class="metadata">FINAL AUTHOR'S REVISION · 2026</p>
+</div>
+
+<p style="color:#762323;font-style:italic;font-size:14px">
+    Non sono previste ulteriori revisioni.
+</p>
+
+</section>
+
+<div class="end-note">
+    END OF DOCUMENT<br>
+    MANUSCRIPT ID: 1931-137
+</div>
+
+<!-- Il manoscritto e' arrivato a destinazione. -->
+
 </main>
 
 <footer>
-    ARCHIVIO 137 — EST. 2026
-    <p>Progetto narrativo di finzione.</p>
+    ARCHIVIO 137 — EST. 2026<br>
+    Scientia omnibus pertinet.<br><br>
+    Documento appartenente a un'opera narrativa di finzione.
+    Gli eventi, gli esperimenti e le dichiarazioni dei
+    personaggi sono fittizi.
 </footer>
+
+<script>
+async function copyCitation() {
+    const citation =
+        "De Luca J. et al. (2026). Mi vergogno di quello che ho fatto. Il mondo deve sapere. Sei la mia ultima speranza. Archivio 137, manoscritto 1931-137. https://archivio137.github.io/";
+
+    const status = document.getElementById("copy-status");
+
+    try {
+        await navigator.clipboard.writeText(citation);
+        status.textContent = "Citazione copiata.";
+    } catch (error) {
+        window.prompt("Copia la citazione:", citation);
+    }
+}
+</script>
 
 </body>
 </html>
